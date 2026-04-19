@@ -1,0 +1,10 @@
+[project]
+name = "my-crewai-project"
+version = "0.1.0"
+description = "A CrewAI project"
+dependencies = [
+    "crewai",
+]
+
+[tool.crewai]
+type = "crew"
